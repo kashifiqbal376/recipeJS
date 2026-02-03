@@ -103,3 +103,4 @@ sortButtons.forEach(button => {
 
 // ------------------ Initial Render ------------------
 updateDisplay();
+// Part 2 submission – PR 3
